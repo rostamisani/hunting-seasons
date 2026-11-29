@@ -23,9 +23,20 @@ map.createPane("labels");
 map.getPane("labels").style.zIndex = 650;
 map.getPane("labels").style.pointerEvents = "none";
 
+// Roads + place labels made for satellite imagery (white text with dark halo).
+// Both sit above the Crown land shading and the WMU dimming, so they stay readable.
+map.createPane("roads");
+map.getPane("roads").style.zIndex = 640;
+map.getPane("roads").style.pointerEvents = "none";
+
 L.tileLayer(
-  "https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png",
-  { subdomains: "abcd", maxZoom: 19, pane: "labels", opacity: 1 }
+  "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}",
+  { maxZoom: 19, pane: "roads", opacity: 0.9, attribution: "Roads © Esri" }
+).addTo(map);
+
+L.tileLayer(
+  "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
+  { maxZoom: 19, pane: "labels", opacity: 1, attribution: "Labels © Esri" }
 ).addTo(map);
 
 L.control.zoom({ position: "bottomright" }).addTo(map);
