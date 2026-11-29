@@ -79,6 +79,66 @@ html, body {
   opacity: 0.7;
 }
 
+/* Legend + disclaimer */
+.legend {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0;
+  font-size: 13px;
+}
+
+.legend-item img,
+.swatch {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+.swatch-wmu { border: 2px solid #ffffff; }
+.swatch-sel { border: 3px solid #ff8800; background: rgba(0,0,0,0.45); }
+
+.disclaimer {
+  margin: 12px 0 0;
+  font-size: 11px;
+  line-height: 1.45;
+  opacity: 0.7;
+}
+
+.disclaimer a { color: #ffb070; }
+
+/* Land-status popup pills */
+.pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+  margin: 4px 0 2px;
+}
+.pill-crown { background: #dcfce7; color: #166534; }
+.pill-park  { background: #dbeafe; color: #1e40af; }
+.pill-none  { background: #fee2e2; color: #991b1b; }
+
+/* Keep the panel from covering the whole map on phones */
+@media (max-width: 600px) {
+  .float-panel {
+    top: 10px;
+    right: 10px;
+    left: 10px;
+    max-width: none;
+    max-height: 55vh;
+    overflow-y: auto;
+    padding: 14px;
+  }
+}
+
 /* SLIDE-UP SEASON PANEL */
 .results-panel {
   position: fixed;
