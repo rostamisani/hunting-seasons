@@ -609,6 +609,82 @@ function wmuAt(latlng) {
 }
 
 /* -------------------------
+   MY LOCATION BUTTON
+   Centres the map on the user, selects their WMU and shows land status.
+------------------------- */
+let myLocationDot = null;
+let myLocationAccuracy = null;
+
+function showMyLocation(lat, lng, accuracy) {
+  const ll = L.latLng(lat, lng);
+  if (myLocationDot) map.removeLayer(myLocationDot);
+  if (myLocationAccuracy) map.removeLayer(myLocationAccuracy);
+
+  myLocationAccuracy = L.circle(ll, {
+    radius: accuracy || 0, pane: "labels", interactive: false,
+    color: "#1a73e8", weight: 1, fillColor: "#1a73e8", fillOpacity: 0.12
+  }).addTo(map);
+  myLocationDot = L.circleMarker(ll, {
+    radius: 8, pane: "labels", interactive: false,
+    color: "#ffffff", weight: 3, fillColor: "#1a73e8", fillOpacity: 1
+  }).addTo(map);
+
+  map.setView(ll, Math.max(map.getZoom(), 14));
+
+  const code = wmuAt(ll);
+  if (code) {
+    document.getElementById("wmu-input").value = code;
+    highlightWMU(code, { fit: false });
+  }
+  openClickPopup(ll);
+}
+
+const LocateControl = L.Control.extend({
+  options: { position: "bottomright" },
+  onAdd() {
+    const btn = L.DomUtil.create("button", "locate-btn");
+    btn.type = "button";
+    btn.title = "Go to my location";
+    btn.setAttribute("aria-label", "Go to my location");
+    btn.innerHTML = `
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" fill="currentColor"/>
+        <circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M12 1v4M12 19v4M1 12h4M19 12h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>`;
+    L.DomEvent.disableClickPropagation(btn);
+
+    btn.addEventListener("click", () => {
+      if (!navigator.geolocation) {
+        alert("Your browser can't share your location.");
+        return;
+      }
+      btn.classList.add("locating");
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          btn.classList.remove("locating");
+          showMyLocation(pos.coords.latitude, pos.coords.longitude, pos.coords.accuracy);
+        },
+        (err) => {
+          btn.classList.remove("locating");
+          if (err.code === err.PERMISSION_DENIED) {
+            alert("Location is turned off for this site. Allow location access in your browser settings, then try again.");
+          } else if (err.code === err.TIMEOUT) {
+            alert("Couldn't find your location in time. Try again, ideally outdoors or with GPS on.");
+          } else {
+            alert("Couldn't get your location. Check that location services are on.");
+          }
+        },
+        { enableHighAccuracy: true, timeout: 15000, maximumAge: 30000 }
+      );
+    });
+    return btn;
+  }
+});
+// Added after the zoom control, so it sits just above the + / − buttons.
+map.addControl(new LocateControl());
+
+/* -------------------------
    RESULTS PANEL
 ------------------------- */
 const resultsPanel = document.getElementById("results-panel");

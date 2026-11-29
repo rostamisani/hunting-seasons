@@ -240,3 +240,22 @@ html, body {
 .pill-federal { background: #d1fae5; color: #14532d; }
 .pill-muni    { background: #ecfccb; color: #3f6212; }
 .pill-reserve { background: #fef3c7; color: #92400e; }
+
+/* My location button (above the zoom buttons) */
+.locate-btn {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 2px solid rgba(0,0,0,0.2);
+  border-radius: 4px;
+  background: #fff;
+  color: #1a73e8;
+  cursor: pointer;
+  background-clip: padding-box;
+}
+.locate-btn:hover { background: #f4f4f4; }
+.locate-btn.locating svg { animation: locate-pulse 1s ease-in-out infinite; }
+@keyframes locate-pulse { 50% { opacity: 0.3; } }
