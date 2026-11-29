@@ -103,8 +103,78 @@ addCrownLayer().catch((e) => console.error("Crown layer failed:", e));
 
 /* -------------------------
    CLICK POPUP (coordinates + actions)
-   NOTE: Crown/private detection is disabled with PMTiles (visual overlay only).
 ------------------------- */
+
+/* -------------------------
+   LAND STATUS CHECK (tap a spot)
+   Asks Ontario's open-data server what is at the point:
+   - Crown Land – MNR Unpatented Land (LIO_Open08 layer 34)
+   - Provincial Park Regulated (LIO_Open03 layer 4)
+   Open Government Licence – Ontario.
+------------------------- */
+const LIO = "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/";
+const CROWN_SERVICE = LIO + "LIO_Open08/MapServer";
+const CROWN_LAYER = 34;
+const PARKS_SERVICE = LIO + "LIO_Open03/MapServer";
+const PARKS_LAYER = 4;
+
+function escapeHtml(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+async function identifyAt(serviceUrl, layerId, latlng) {
+  const b = map.getBounds();
+  const size = map.getSize();
+  const params = new URLSearchParams({
+    geometry: `${latlng.lng},${latlng.lat}`,
+    geometryType: "esriGeometryPoint",
+    sr: "4326",
+    layers: `all:${layerId}`,
+    tolerance: "2",
+    mapExtent: `${b.getWest()},${b.getSouth()},${b.getEast()},${b.getNorth()}`,
+    imageDisplay: `${size.x},${size.y},96`,
+    returnGeometry: "false",
+    f: "json"
+  });
+  const res = await fetch(`${serviceUrl}/identify?${params}`);
+  if (!res.ok) throw new Error("identify failed");
+  const data = await res.json();
+  if (data.error) throw new Error("identify failed");
+  return (data.results && data.results[0]) || null;
+}
+
+function nameField(attrs) {
+  for (const k in attrs) {
+    const v = attrs[k];
+    if (/NAME/i.test(k) && v && v !== "Null") return v;
+  }
+  return "";
+}
+
+async function checkLandStatus(latlng) {
+  try {
+    const [park, crown] = await Promise.all([
+      identifyAt(PARKS_SERVICE, PARKS_LAYER, latlng),
+      identifyAt(CROWN_SERVICE, CROWN_LAYER, latlng)
+    ]);
+    if (park) {
+      return `<span class="pill pill-park">Provincial park</span> ${escapeHtml(nameField(park.attributes))}
+        <div class="land-note">Hunting rules in parks differ. Check the park's rules.</div>`;
+    }
+    if (crown) {
+      const a = crown.attributes || {};
+      const ha = Number(a.AREA_IN_HA || a["Area In Hectares"]);
+      return `<span class="pill pill-crown">Crown land</span>` +
+        (ha ? ` <span class="land-note-inline">(parcel ≈ ${Math.round(ha).toLocaleString()} ha)</span>` : "") +
+        `<div class="land-note">Mapped as unpatented Crown land. Check for leases, permits and posted signs.</div>`;
+    }
+    return `<span class="pill pill-none">Not mapped as Crown land</span>
+      <div class="land-note">Probably private land. You need the owner's permission.</div>`;
+  } catch {
+    return `Couldn't check land status right now. Use the purple Crown land shading on the map.`;
+  }
+}
 function fmtCoord(n) {
   return Number(n).toFixed(6);
 }
@@ -156,9 +226,11 @@ function openClickPopup(latlng) {
   const coordsText = `${fmtCoord(lat)}, ${fmtCoord(lng)}`;
   const id = `cp_${Date.now()}`;
 
+  const wmuCode = wmuAt(latlng);
   const landStatusHTML = `
-    <div style="margin-top:10px;padding:12px;border-radius:8px;background:#f4f4f4;color:#333;font-size:14px;line-height:1.35;">
-      Land status: <b>visual overlay only</b> (Crown layer is shown on map)
+    <div data-land style="margin-top:10px;padding:12px;border-radius:8px;background:#f4f4f4;color:#333;font-size:14px;line-height:1.35;">
+      ${wmuCode ? `<div style="font-weight:700;margin-bottom:4px;">WMU ${escapeHtml(wmuCode)}</div>` : ""}
+      <div data-land-status>Checking land status…</div>
     </div>`;
 
   const popupHTML = `
@@ -204,6 +276,12 @@ function openClickPopup(latlng) {
 
     L.DomEvent.disableClickPropagation(root);
     L.DomEvent.disableScrollPropagation(root);
+
+    // Fill in Crown land / park / private status for this spot.
+    const statusEl = root.querySelector("[data-land-status]");
+    checkLandStatus(latlng).then((html) => {
+      if (statusEl) statusEl.innerHTML = html;
+    });
 
     const msg = root.querySelector("[data-msg]");
     const showMsg = (text, ok = true) => {
@@ -255,7 +333,9 @@ function openClickPopup(latlng) {
 
 map.on("click", (e) => openClickPopup(e.latlng));
 
-(function openFromURL() {
+// Opens a shared ?lat=&lng= link. Called after the WMUs load so the popup
+// can name the WMU and the WMU zoom doesn't override the shared location.
+function openFromURL() {
   const params = new URLSearchParams(window.location.search);
   const lat = params.get("lat");
   const lng = params.get("lng");
@@ -267,7 +347,7 @@ map.on("click", (e) => openClickPopup(e.latlng));
   const ll = L.latLng(latNum, lngNum);
   map.setView(ll, Math.max(map.getZoom(), 12));
   openClickPopup(ll);
-})();
+}
 
 /* -------------------------
    WMU STYLE
@@ -285,6 +365,11 @@ function highlightStyle() {
 ------------------------- */
 map.createPane("wmuPane");
 map.getPane("wmuPane").style.zIndex = 630;
+
+// Dim layer that darkens everything outside the selected WMU (between Crown 620 and WMU 630).
+map.createPane("maskPane");
+map.getPane("maskPane").style.zIndex = 625;
+map.getPane("maskPane").style.pointerEvents = "none";
 
 /* -------------------------
    LOAD WMU GEOJSON
@@ -306,25 +391,74 @@ fetch("wmu.json")
         const code = getWMUCodeFromFeature(feature);
         if (code) {
           wmuIndex[code] = layer;
+          // Tapping selects the WMU without zooming, so you can keep
+          // tapping spots inside it to check land status.
           layer.on("click", () => {
             document.getElementById("wmu-input").value = code;
-            highlightWMU(code);
+            highlightWMU(code, { fit: false });
           });
         }
       }
     }).addTo(map);
 
     map.fitBounds(wmuLayer.getBounds(), { padding: [20, 20] });
+    openFromURL();
   });
 
-function highlightWMU(code) {
+let dimMask = null;
+const WORLD_RING = [[-89.9, -360], [-89.9, 360], [89.9, 360], [89.9, -360]];
+
+// Outer rings of a (Multi)Polygon as Leaflet [lat, lng] arrays.
+function outerRings(geom) {
+  const polys =
+    geom.type === "Polygon" ? [geom.coordinates] :
+    geom.type === "MultiPolygon" ? geom.coordinates : [];
+  return polys.map((p) => p[0].map((c) => [c[1], c[0]]));
+}
+
+function highlightWMU(code, opts = {}) {
   if (!wmuLayer) return false;
   wmuLayer.setStyle(defaultStyle);
+  if (dimMask) { map.removeLayer(dimMask); dimMask = null; }
+
   const layer = wmuIndex[code];
   if (!layer) return false;
   layer.setStyle(highlightStyle());
-  map.fitBounds(layer.getBounds(), { padding: [20, 20] });
+  layer.bringToFront();
+
+  // Darken everything outside the selected WMU so its Crown land stands out.
+  dimMask = L.polygon([WORLD_RING, ...outerRings(layer.feature.geometry)], {
+    pane: "maskPane",
+    stroke: false,
+    fillColor: "#000",
+    fillOpacity: 0.5,
+    interactive: false
+  }).addTo(map);
+
+  if (opts.fit !== false) map.fitBounds(layer.getBounds(), { padding: [20, 20] });
   return true;
+}
+
+// Which WMU contains a point (ray casting on the WMU polygons).
+function inRing(x, y, ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+function inGeometry(lng, lat, geom) {
+  const polys = geom.type === "Polygon" ? [geom.coordinates] : geom.type === "MultiPolygon" ? geom.coordinates : [];
+  return polys.some((rings) => inRing(lng, lat, rings[0]) && !rings.slice(1).some((h) => inRing(lng, lat, h)));
+}
+function wmuAt(latlng) {
+  for (const code in wmuIndex) {
+    const layer = wmuIndex[code];
+    if (!layer.getBounds().contains(latlng)) continue;
+    if (inGeometry(latlng.lng, latlng.lat, layer.feature.geometry)) return code;
+  }
+  return null;
 }
 
 /* -------------------------
