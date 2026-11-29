@@ -47,6 +47,8 @@ map.getPane("crown").style.pointerEvents = "none";
 const CROWNLAND_PMTILES_URL =
   "https://pub-8893894998dd4691bbbeafce41f000a8.r2.dev/crownland.pmtiles";
 
+let crownPmLayer = null;
+
 async function addCrownLayer() {
   const p = new pmtiles.PMTiles(CROWNLAND_PMTILES_URL);
 
@@ -88,7 +90,9 @@ async function addCrownLayer() {
     paint_rules: rules
   });
 
-  layer.addTo(map);
+  crownPmLayer = layer;
+  // If a WMU is already selected, the purple selected-WMU layer is showing instead.
+  if (!crownImageOn) layer.addTo(map);
 
   // 3) Zoom in automatically so you’re not stuck at a zoom with no tiles/features
   // (Many datasets only start showing at z>=8 or z>=9)
@@ -405,6 +409,80 @@ fetch("wmu.json")
     openFromURL();
   });
 
+/* -------------------------
+   SELECTED-WMU CROWN LAND (purple, any zoom)
+   Ontario's server draws Crown Land – MNR Unpatented Land in purple for the
+   current map view. Shown while a WMU is selected; the dim mask darkens
+   everything outside the WMU, so only its Crown land stands out.
+------------------------- */
+const CROWN_PURPLE_LAYERS = JSON.stringify([{
+  id: 34,
+  source: { type: "mapLayer", mapLayerId: 34 },
+  drawingInfo: {
+    renderer: {
+      type: "simple",
+      symbol: {
+        type: "esriSFS",
+        style: "esriSFSSolid",
+        color: [124, 92, 255, 150],
+        outline: { type: "esriSLS", style: "esriSLSSolid", color: [91, 33, 182, 255], width: 1 }
+      }
+    }
+  }
+}]);
+
+let crownImage = null;
+let crownImageOn = false;
+let crownImageTimer = null;
+
+function crownExportUrl() {
+  const b = map.getBounds();
+  const sw = map.options.crs.project(b.getSouthWest());
+  const ne = map.options.crs.project(b.getNorthEast());
+  const size = map.getSize();
+  const params = new URLSearchParams({
+    bbox: `${sw.x},${sw.y},${ne.x},${ne.y}`,
+    bboxSR: "3857",
+    imageSR: "3857",
+    size: `${Math.min(size.x, 4096)},${Math.min(size.y, 4096)}`,
+    format: "png32",
+    transparent: "true",
+    dynamicLayers: CROWN_PURPLE_LAYERS,
+    f: "image"
+  });
+  return `${CROWN_SERVICE}/export?${params}`;
+}
+
+function refreshCrownImage() {
+  if (!crownImageOn) return;
+  const bounds = map.getBounds();
+  const next = L.imageOverlay(crownExportUrl(), bounds, {
+    pane: "crown",
+    opacity: 1,
+    interactive: false,
+    attribution: "Crown land: Ontario MNR (OGL-Ontario)"
+  });
+  // Swap in the new image once it has loaded, to avoid flicker.
+  next.once("load", () => {
+    if (!crownImageOn) { map.removeLayer(next); return; }
+    if (crownImage) map.removeLayer(crownImage);
+    crownImage = next;
+  });
+  next.addTo(map);
+}
+
+map.on("moveend", () => {
+  clearTimeout(crownImageTimer);
+  crownImageTimer = setTimeout(refreshCrownImage, 150);
+});
+
+function showSelectedCrown() {
+  crownImageOn = true;
+  // Hide the PMTiles overlay while the purple layer is on, so colours don't double up.
+  if (crownPmLayer && map.hasLayer(crownPmLayer)) map.removeLayer(crownPmLayer);
+  refreshCrownImage();
+}
+
 let dimMask = null;
 const WORLD_RING = [[-89.9, -360], [-89.9, 360], [89.9, 360], [89.9, -360]];
 
@@ -435,6 +513,7 @@ function highlightWMU(code, opts = {}) {
     interactive: false
   }).addTo(map);
 
+  showSelectedCrown();
   if (opts.fit !== false) map.fitBounds(layer.getBounds(), { padding: [20, 20] });
   return true;
 }
