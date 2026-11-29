@@ -748,3 +748,12 @@ function renderSeasons(wmu, species, entry) {
   resultsBody.innerHTML = html;
   openResults();
 }
+
+/* -------------------------
+   INSTALLABLE APP: register the service worker (offline fallback)
+------------------------- */
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch((e) => console.warn("Service worker failed:", e));
+  });
+}
