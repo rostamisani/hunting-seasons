@@ -466,14 +466,13 @@ function lioLayer(id, colourKey) {
 // In dynamicLayers the first entry draws on top.
 const CROWN_DYNAMIC = JSON.stringify([lioLayer(34, "crown")]);
 const PROTECTED_SERVICE = LIO + "LIO_Open03/MapServer";
-const PROTECTED_DYNAMIC = JSON.stringify([
-  lioLayer(3, "municipal"),
-  lioLayer(2, "consReserve"),
-  lioLayer(4, "provPark"),
-  lioLayer(9, "federal"),
-  lioLayer(10, "federal"),
-  lioLayer(12, "reserve")
-]);
+// Split into small groups: Ontario's server rejects request URLs longer
+// than ~2,000 characters, and each coloured layer adds ~450 characters.
+const PROTECTED_GROUPS = [
+  [lioLayer(4, "provPark"), lioLayer(2, "consReserve")],
+  [lioLayer(10, "federal"), lioLayer(9, "federal")],
+  [lioLayer(3, "municipal"), lioLayer(12, "reserve")]
+].map((g) => JSON.stringify(g));
 
 // An image layer that Ontario's server redraws for the current map view.
 function makeLioImageLayer(serviceUrl, dynamicLayers, pane) {
@@ -509,6 +508,10 @@ function makeLioImageLayer(serviceUrl, dynamicLayers, pane) {
       if (state.image) map.removeLayer(state.image);
       state.image = next;
     });
+    next.once("error", () => {
+      console.warn("Land layer image failed to load:", serviceUrl);
+      map.removeLayer(next);
+    });
     next.addTo(map);
   }
 
@@ -526,15 +529,16 @@ map.getPane("protected").style.zIndex = 622;
 map.getPane("protected").style.pointerEvents = "none";
 
 const crownImageLayer = makeLioImageLayer(CROWN_SERVICE, CROWN_DYNAMIC, "crown");
-const protectedImageLayer = makeLioImageLayer(PROTECTED_SERVICE, PROTECTED_DYNAMIC, "protected");
-protectedImageLayer.show();
+const protectedImageLayers = PROTECTED_GROUPS.map((d) =>
+  makeLioImageLayer(PROTECTED_SERVICE, d, "protected"));
+protectedImageLayers.forEach((l) => l.show());
 
 let lioRefreshTimer = null;
 map.on("moveend", () => {
   clearTimeout(lioRefreshTimer);
   lioRefreshTimer = setTimeout(() => {
     crownImageLayer.refresh();
-    protectedImageLayer.refresh();
+    protectedImageLayers.forEach((l) => l.refresh());
   }, 150);
 });
 
