@@ -103,7 +103,7 @@ async function addCrownLayer() {
 
   crownPmLayer = layer;
   // If a WMU is already selected, the purple selected-WMU layer is showing instead.
-  if (!crownImageOn) layer.addTo(map);
+  if (!crownImageOnNow()) layer.addTo(map);
 
   // 3) Zoom in automatically so you’re not stuck at a zoom with no tiles/features
   // (Many datasets only start showing at z>=8 or z>=9)
@@ -167,15 +167,25 @@ function nameField(attrs) {
   return "";
 }
 
+const PROTECTED_TYPES = {
+  4:  { key: "provPark",    cls: "pill-park",    note: "Hunting rules in provincial parks differ. Check the park's rules." },
+  2:  { key: "consReserve", cls: "pill-cons",    note: "Hunting is often allowed in conservation reserves, but check the reserve's rules." },
+  10: { key: "federal",     cls: "pill-federal", note: "Federal protected area. Hunting is usually not allowed." },
+  9:  { key: "federal",     cls: "pill-federal", note: "National Wildlife Area. Federal rules and permits apply." },
+  3:  { key: "municipal",   cls: "pill-muni",    note: "Municipal park. Hunting is usually not allowed." },
+  12: { key: "reserve",     cls: "pill-reserve", note: "First Nation reserve. You need the community's permission." }
+};
+
 async function checkLandStatus(latlng) {
   try {
-    const [park, crown] = await Promise.all([
-      identifyAt(PARKS_SERVICE, PARKS_LAYER, latlng),
+    const [prot, crown] = await Promise.all([
+      identifyAt(PROTECTED_SERVICE, "4,2,10,9,3,12", latlng),
       identifyAt(CROWN_SERVICE, CROWN_LAYER, latlng)
     ]);
-    if (park) {
-      return `<span class="pill pill-park">Provincial park</span> ${escapeHtml(nameField(park.attributes))}
-        <div class="land-note">Hunting rules in parks differ. Check the park's rules.</div>`;
+    if (prot && PROTECTED_TYPES[prot.layerId]) {
+      const t = PROTECTED_TYPES[prot.layerId];
+      return `<span class="pill ${t.cls}">${escapeHtml(LAND_COLOURS[t.key].label)}</span> ${escapeHtml(nameField(prot.attributes))}
+        <div class="land-note">${escapeHtml(t.note)}</div>`;
     }
     if (crown) {
       const a = crown.attributes || {};
@@ -187,7 +197,7 @@ async function checkLandStatus(latlng) {
     return `<span class="pill pill-none">Not mapped as Crown land</span>
       <div class="land-note">Probably private land. You need the owner's permission.</div>`;
   } catch {
-    return `Couldn't check land status right now. Use the purple Crown land shading on the map.`;
+    return `Couldn't check land status right now. Use the coloured shading on the map.`;
   }
 }
 function fmtCoord(n) {
@@ -421,77 +431,120 @@ fetch("wmu.json")
   });
 
 /* -------------------------
-   SELECTED-WMU CROWN LAND (purple, any zoom)
-   Ontario's server draws Crown Land – MNR Unpatented Land in purple for the
-   current map view. Shown while a WMU is selected; the dim mask darkens
-   everything outside the WMU, so only its Crown land stands out.
+   LAND TYPE COLOURS (Ontario LIO open data, drawn by Ontario's server)
+   - Crown land (purple): shown when a WMU is selected (PMTiles shows it otherwise)
+   - Parks & protected areas, First Nation reserves: always shown
 ------------------------- */
-const CROWN_PURPLE_LAYERS = JSON.stringify([{
-  id: 34,
-  source: { type: "mapLayer", mapLayerId: 34 },
-  drawingInfo: {
-    renderer: {
-      type: "simple",
-      symbol: {
-        type: "esriSFS",
-        style: "esriSFSSolid",
-        color: [124, 92, 255, 150],
-        outline: { type: "esriSLS", style: "esriSLSSolid", color: [91, 33, 182, 255], width: 1 }
+const LAND_COLOURS = {
+  crown:        { fill: [124, 92, 255, 150], line: [91, 33, 182, 255],  label: "Crown land" },
+  provPark:     { fill: [34, 197, 94, 150],  line: [21, 128, 61, 255],  label: "Provincial park" },
+  consReserve:  { fill: [20, 184, 166, 150], line: [15, 118, 110, 255], label: "Conservation reserve" },
+  federal:      { fill: [22, 101, 52, 160],  line: [20, 83, 45, 255],   label: "National park / wildlife area" },
+  municipal:    { fill: [163, 230, 53, 140], line: [77, 124, 15, 255],  label: "Municipal park" },
+  reserve:      { fill: [245, 158, 11, 140], line: [180, 83, 9, 255],   label: "First Nation reserve" }
+};
+
+function lioLayer(id, colourKey) {
+  const c = LAND_COLOURS[colourKey];
+  return {
+    id,
+    source: { type: "mapLayer", mapLayerId: id },
+    drawingInfo: {
+      renderer: {
+        type: "simple",
+        symbol: {
+          type: "esriSFS",
+          style: "esriSFSSolid",
+          color: c.fill,
+          outline: { type: "esriSLS", style: "esriSLSSolid", color: c.line, width: 1 }
+        }
       }
     }
+  };
+}
+
+// In dynamicLayers the first entry draws on top.
+const CROWN_DYNAMIC = JSON.stringify([lioLayer(34, "crown")]);
+const PROTECTED_SERVICE = LIO + "LIO_Open03/MapServer";
+const PROTECTED_DYNAMIC = JSON.stringify([
+  lioLayer(3, "municipal"),
+  lioLayer(2, "consReserve"),
+  lioLayer(4, "provPark"),
+  lioLayer(9, "federal"),
+  lioLayer(10, "federal"),
+  lioLayer(12, "reserve")
+]);
+
+// An image layer that Ontario's server redraws for the current map view.
+function makeLioImageLayer(serviceUrl, dynamicLayers, pane) {
+  const state = { on: false, image: null };
+
+  function url() {
+    const b = map.getBounds();
+    const sw = map.options.crs.project(b.getSouthWest());
+    const ne = map.options.crs.project(b.getNorthEast());
+    const size = map.getSize();
+    const params = new URLSearchParams({
+      bbox: `${sw.x},${sw.y},${ne.x},${ne.y}`,
+      bboxSR: "3857",
+      imageSR: "3857",
+      size: `${Math.min(size.x, 4096)},${Math.min(size.y, 4096)}`,
+      format: "png32",
+      transparent: "true",
+      dynamicLayers,
+      f: "image"
+    });
+    return `${serviceUrl}/export?${params}`;
   }
-}]);
 
-let crownImage = null;
-let crownImageOn = false;
-let crownImageTimer = null;
+  function refresh() {
+    if (!state.on) return;
+    const next = L.imageOverlay(url(), map.getBounds(), {
+      pane, opacity: 1, interactive: false,
+      attribution: "Land data: Ontario MNR (OGL-Ontario)"
+    });
+    // Swap in the new image once loaded, to avoid flicker.
+    next.once("load", () => {
+      if (!state.on) { map.removeLayer(next); return; }
+      if (state.image) map.removeLayer(state.image);
+      state.image = next;
+    });
+    next.addTo(map);
+  }
 
-function crownExportUrl() {
-  const b = map.getBounds();
-  const sw = map.options.crs.project(b.getSouthWest());
-  const ne = map.options.crs.project(b.getNorthEast());
-  const size = map.getSize();
-  const params = new URLSearchParams({
-    bbox: `${sw.x},${sw.y},${ne.x},${ne.y}`,
-    bboxSR: "3857",
-    imageSR: "3857",
-    size: `${Math.min(size.x, 4096)},${Math.min(size.y, 4096)}`,
-    format: "png32",
-    transparent: "true",
-    dynamicLayers: CROWN_PURPLE_LAYERS,
-    f: "image"
-  });
-  return `${CROWN_SERVICE}/export?${params}`;
+  return {
+    show() { state.on = true; refresh(); },
+    hide() { state.on = false; if (state.image) { map.removeLayer(state.image); state.image = null; } },
+    refresh,
+    get on() { return state.on; }
+  };
 }
 
-function refreshCrownImage() {
-  if (!crownImageOn) return;
-  const bounds = map.getBounds();
-  const next = L.imageOverlay(crownExportUrl(), bounds, {
-    pane: "crown",
-    opacity: 1,
-    interactive: false,
-    attribution: "Crown land: Ontario MNR (OGL-Ontario)"
-  });
-  // Swap in the new image once it has loaded, to avoid flicker.
-  next.once("load", () => {
-    if (!crownImageOn) { map.removeLayer(next); return; }
-    if (crownImage) map.removeLayer(crownImage);
-    crownImage = next;
-  });
-  next.addTo(map);
-}
+// Parks sit just above Crown land (620) and below the WMU dimming (625).
+map.createPane("protected");
+map.getPane("protected").style.zIndex = 622;
+map.getPane("protected").style.pointerEvents = "none";
 
+const crownImageLayer = makeLioImageLayer(CROWN_SERVICE, CROWN_DYNAMIC, "crown");
+const protectedImageLayer = makeLioImageLayer(PROTECTED_SERVICE, PROTECTED_DYNAMIC, "protected");
+protectedImageLayer.show();
+
+let lioRefreshTimer = null;
 map.on("moveend", () => {
-  clearTimeout(crownImageTimer);
-  crownImageTimer = setTimeout(refreshCrownImage, 150);
+  clearTimeout(lioRefreshTimer);
+  lioRefreshTimer = setTimeout(() => {
+    crownImageLayer.refresh();
+    protectedImageLayer.refresh();
+  }, 150);
 });
 
+// Used by addCrownLayer(): skip the PMTiles overlay while the WMU layer is showing.
+function crownImageOnNow() { return crownImageLayer.on; }
+
 function showSelectedCrown() {
-  crownImageOn = true;
   // Hide the PMTiles overlay while the purple layer is on, so colours don't double up.
   if (crownPmLayer && map.hasLayer(crownPmLayer)) map.removeLayer(crownPmLayer);
-  refreshCrownImage();
+  crownImageLayer.show();
 }
 
 let dimMask = null;
