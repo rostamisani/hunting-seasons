@@ -1,0 +1,8 @@
+/*.pmtiles
+  Content-Type: application/octet-stream
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Headers: Range
+  Cache-Control: public, max-age=31536000, immutable
+
+/*
+  Access-Control-Allow-Origin: *

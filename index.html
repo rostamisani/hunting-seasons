@@ -5,6 +5,7 @@
   <title>Ontario Hunting Seasons Map</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+  <!-- Leaflet -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
@@ -13,6 +14,17 @@
 
 <body>
   <div id="map"></div>
+
+  <!-- Buy Me a Coffee button -->
+  <a
+    class="bmc-btn"
+    href="https://buymeacoffee.com/SeanSani"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Buy me a coffee"
+  >
+    ☕ Buy me a coffee
+  </a>
 
   <div class="float-panel">
     <h2>Hunting Season Finder</h2>
@@ -47,6 +59,13 @@
     <div class="results-body" id="results"></div>
   </div>
 
-  <script src="app.js"></script>
+  <!-- ✅ REQUIRED for Crown Land PMTiles -->
+  <script src="https://unpkg.com/pmtiles@3.0.6/dist/pmtiles.js"></script>
+<script src="https://unpkg.com/protomaps-leaflet@4.0.1/dist/protomaps-leaflet.js"></script>
+<script src="app.js"></script>
+
+
+
+
 </body>
 </html>

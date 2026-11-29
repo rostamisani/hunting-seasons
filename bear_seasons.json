@@ -1,24 +1,857 @@
 {
   "1A": {
-    "spring": [
-      "May 1\u2013June 15 (spring bear)."
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
     ],
-    "fall": []
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "1C": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "1D": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "2": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "3": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "4": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "5": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "6": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "7A": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31.",
+      "Note: Only bows and muzzle-loading guns permitted."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
   },
   "7B": {
-    "spring": [
-      "May 1\u2013June 15 (spring bear)."
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
     ],
-    "fall": [
-      "Sept 2\u2013Nov 30 (fall bear)."
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "8": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "9": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "10": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "11A": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "11B": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "12": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "13": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "14": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "15": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "16": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "17": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "18": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "19": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "21": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "22": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "23": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "24": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "25": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "26": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "27": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "28": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "29": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "30": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "31": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "32": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "33": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "34": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "35": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "36": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "37": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "38": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "39": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "40": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "41": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "42": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "43": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "44": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "45": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: August 15–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "46": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
     ]
   },
   "47": {
-    "spring": [
-      "May 1\u2013June 15 (spring bear)."
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
     ],
-    "fall": [
-      "Sept 2\u2013Nov 30 (fall bear)."
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "48": {
+    "firearms": [
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "49": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "50": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "53": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "54": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "55": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "56": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "57": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "58": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "59": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "60": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "61": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "62": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "63": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "64": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "66": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "67": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "68": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 1–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "69": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "71": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "72": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "73": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "74": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "75": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "76": {
+    "firearms": [
+      "Resident: May 1–June 15.",
+      "Resident: September 2–November 30."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "82A": {
+    "firearms": [
+      "Resident: May 1–May 7."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "83": {
+    "firearms": [
+      "Resident: May 1–May 7."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
+    ]
+  },
+  "84": {
+    "firearms": [
+      "Resident: May 1–May 7."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "No controlled bear hunt."
     ]
   }
 }

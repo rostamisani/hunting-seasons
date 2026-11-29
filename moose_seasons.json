@@ -1,23 +1,533 @@
 {
   "2": {
-    "bows": [
-      "Example: Sept 20\u2013Oct 10 (bows only)."
-    ],
     "firearms": [],
-    "cow_calf": []
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 20–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "3": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 20–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "4": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 20–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
   },
   "5": {
-    "bows": [
-      "Example: Sept 27\u2013Oct 17 (bows only)."
-    ],
     "firearms": [],
-    "cow_calf": []
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "6": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "7B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "8": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "9A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "9B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "11A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "11B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "12": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "13": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "14": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "15": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "18A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 20–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "19": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "21": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "22": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "23": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "24": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 20–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "27": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 20–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "28": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "29": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "30": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "31": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "32": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "33": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "35": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "36": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "37": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "38": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "39": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "40": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "41": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "42": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 27–October 17 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
   },
   "46": {
-    "bows": [
-      "Example: Oct 4\u2013Oct 10 (bows only)."
-    ],
     "firearms": [],
-    "cow_calf": []
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "47": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "48": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "49": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "50": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "53": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "54": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "55": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "56": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "57": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "58": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "59": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "60": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "61": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "62": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "63": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 4–October 10 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
+  },
+  "65": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 5–October 7 (bows only; hunters with lower limb disability).",
+      "Resident: October 8–October 14 (bows only)."
+    ],
+    "controlled": [
+      "Moose requires a valid tag. Seasons vary by WMU and tag type; see official moose tag tables."
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "1C": {
     "firearms": [
-      "Resident: September 20\u2013December 15."
+      "Resident: September 20–December 15."
     ],
     "muzzleloader": [],
     "bow": [],
@@ -11,11 +11,35 @@
   },
   "2": {
     "firearms": [
-      "Resident: October 11\u2013December 15."
+      "Resident: October 11–December 15."
     ],
     "muzzleloader": [],
     "bow": [
-      "Resident: September 1\u2013October 10 (bows only)."
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "3": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "4": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
     ],
     "controlled": [
       "See official controlled deer table."
@@ -23,13 +47,13 @@
   },
   "5": {
     "firearms": [
-      "Resident: October 11\u2013December 15."
+      "Resident: October 11–December 15."
     ],
     "muzzleloader": [
-      "Resident: October 4\u2013October 10 (muzzle-loading guns and bows)."
+      "Resident: October 4–October 10 (muzzle-loading guns and bows)."
     ],
     "bow": [
-      "Resident: September 1\u2013October 3 (bows only)."
+      "Resident: September 1–October 3 (bows only)."
     ],
     "controlled": [
       "See official controlled deer table."
@@ -37,13 +61,613 @@
   },
   "6": {
     "firearms": [
-      "Resident: October 11\u2013December 15."
+      "Resident: October 11–December 15."
     ],
     "muzzleloader": [
-      "Resident: October 4\u2013October 10 (muzzle-loading guns and bows)."
+      "Resident: October 4–October 10 (muzzle-loading guns and bows)."
     ],
     "bow": [
-      "Resident: September 1\u2013October 3 (bows only)."
+      "Resident: September 1–October 3 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "7A": {
+    "firearms": [],
+    "muzzleloader": [
+      "Resident: October 4–December 15 (muzzle-loading guns and bows).",
+      "Resident: October 18–December 15 (bows and muzzle-loading guns only tags)."
+    ],
+    "bow": [
+      "Resident: September 1–October 3 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "7B": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [
+      "Resident: October 4–October 10 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: September 1–October 3 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "8": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [
+      "Resident: October 4–October 10 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: September 1–October 3 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "9A": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [
+      "Resident: October 4–October 10 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: September 1–October 3 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "9B": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [
+      "Resident: October 4–October 10 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: September 1–October 3 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "10": {
+    "firearms": [
+      "Resident: November 1–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–October 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "11A": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [
+      "Resident: October 4–October 10 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: September 1–October 3 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "11B": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "12A": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "12B": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "13": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "14": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "15A": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "15B": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "16A": {
+    "firearms": [
+      "Resident: September 20–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "16B": {
+    "firearms": [
+      "Resident: September 20–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "16C": {
+    "firearms": [
+      "Resident: September 20–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "17": {
+    "firearms": [
+      "Resident: September 20–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "18A": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 20–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "18B": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [
+      "Resident: September 20–October 10 (muzzle-loading guns and bows).",
+      "Resident: September 20–October 10 (bows and muzzle-loading guns only tags)."
+    ],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "19": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "21A": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "21B": {
+    "firearms": [
+      "Resident: October 11–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "22": {
+    "firearms": [
+      "Resident: October 11–November 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10; November 16–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "23": {
+    "firearms": [
+      "Resident: October 11–November 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10; November 16–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "24": {
+    "firearms": [
+      "Resident: October 11–November 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10; November 16–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "25": {
+    "firearms": [
+      "Resident: September 20–December 15."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "26": {
+    "firearms": [
+      "Resident: September 20–October 31."
+    ],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "27": {
+    "firearms": [
+      "Resident: October 11–November 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10; November 16–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "28": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "29": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "30": {
+    "firearms": [
+      "Resident: October 11–November 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10; November 16–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "31": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "32": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "33": {
+    "firearms": [
+      "Resident: October 11–November 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: September 1–October 10; November 16–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "34": {
+    "firearms": [
+      "Resident: October 11–November 15."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: November 16–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "35": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "36": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "37": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "38": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "39": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "40": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "41": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "42": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "43A": {
+    "firearms": [
+      "Resident: November 17–November 23."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 16 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "43B": {
+    "firearms": [
+      "Resident: November 17–November 23."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 16 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "44": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "45": {
+    "firearms": [
+      "Resident: November 8–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 7; November 17–November 30; December 8–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "46": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
     ],
     "controlled": [
       "See official controlled deer table."
@@ -51,16 +675,1006 @@
   },
   "47": {
     "firearms": [
-      "Resident: November 3\u2013November 16 (rifles/shotguns/muzzle-loading guns and bows)."
+      "Resident: November 3–November 16."
     ],
-    "muzzleloader": [
-      "Resident: December 1\u2013December 7 (muzzle-loading guns and bows)."
-    ],
+    "muzzleloader": [],
     "bow": [
-      "Resident: October 1\u2013November 2; November 17\u2013December 15 (bows only)."
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
     ],
     "controlled": [
-      "See controlled deer hunt table for WMU 47 in official regs."
+      "See official controlled deer table."
+    ]
+  },
+  "48": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "49": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "50": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "53A": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "53B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "54": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "55A": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "55B": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "56": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "57": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "58": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 17–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "59": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "60": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "61": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "62": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "63A": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "63B": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "64A": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "64B": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "65": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–October 4; October 15–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "66A": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "66B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: November 10–November 15 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "67": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "68A": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "68B": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "69A1": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "69A2": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "69A3": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "69B": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "70": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "71": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "72A": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "72B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "73": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "74A": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "74B": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "75": {
+    "firearms": [
+      "Resident: November 3–November 16."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 17–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "76A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "76B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "76C": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "76D": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "76E": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "77A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "77B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "77C": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "78A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "78B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "78C": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "78D": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "78E": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "79C": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "79D": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "80": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "81A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "81B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 8–November 30; December 6–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "82A": {
+    "firearms": [
+      "Resident: November 3–November 9."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "82B": {
+    "firearms": [
+      "Resident: November 3–November 9."
+    ],
+    "muzzleloader": [
+      "Resident: November 17–November 23, December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 16; November 24–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "82C": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table.",
+      "Unique deer seasons/administration; contact local MNR work centre."
+    ]
+  },
+  "83A": {
+    "firearms": [
+      "Resident: November 3–November 9."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "83B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table.",
+      "Unique deer seasons/administration; contact local MNR work centre."
+    ]
+  },
+  "83C": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table.",
+      "Unique deer seasons/administration; contact local MNR work centre."
+    ]
+  },
+  "84": {
+    "firearms": [
+      "Resident: November 3–November 9."
+    ],
+    "muzzleloader": [
+      "Resident: December 1–December 7 (muzzle-loading guns and bows)."
+    ],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "85A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "85B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "85C": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "86A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "86B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "87A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "87B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "87C": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "87D": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "87E": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "88": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "89A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "89B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "90A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "90B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "91A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 16; November 24–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "91B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 16; November 24–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "92A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 16; November 24–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "92B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 16; November 24–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "92C": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 16; November 24–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "92D": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 16; November 24–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "93A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "93B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–November 30; December 8–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "93C": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [],
+    "controlled": [
+      "See official controlled deer table.",
+      "Unique deer seasons/administration; contact local MNR work centre."
+    ]
+  },
+  "94A": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
+    ]
+  },
+  "94B": {
+    "firearms": [],
+    "muzzleloader": [],
+    "bow": [
+      "Resident: October 1–November 2; November 10–December 31 (bows only)."
+    ],
+    "controlled": [
+      "See official controlled deer table."
     ]
   }
 }
