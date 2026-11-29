@@ -1,0 +1,38 @@
+# Publishes the site to the existing Cloudflare Pages project (huntpal.ca)
+# every time something is saved to the main branch.
+#
+# One-time setup in GitHub → Settings → Secrets and variables → Actions:
+#   Secrets:   CLOUDFLARE_API_TOKEN   (Cloudflare API token with "Cloudflare Pages: Edit")
+#              CLOUDFLARE_ACCOUNT_ID  (your Cloudflare account ID)
+#   Variables: CLOUDFLARE_PROJECT_NAME (the Pages project name, as shown in Workers & Pages)
+name: Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:   # lets you run it manually from the Actions tab
+
+concurrency:
+  group: cloudflare-pages-deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      # Copy only the website files (not the .github folder) into ./site
+      - name: Prepare site files
+        run: |
+          mkdir site
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'site' ./ site/
+
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy site --project-name=${{ vars.CLOUDFLARE_PROJECT_NAME }} --branch=main --commit-dirty=true
