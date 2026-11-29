@@ -29,6 +29,11 @@ jobs:
         run: |
           mkdir site
           rsync -a --exclude '.git' --exclude '.github' --exclude 'site' ./ site/
+          # Give app.js / styles.css a new address on every deploy, so browsers
+          # (especially Safari) can't keep using an old saved copy.
+          v="${GITHUB_SHA::7}"
+          sed -i "s#src=\"app\.js\"#src=\"app.js?v=$v\"#; s#href=\"styles\.css\"#href=\"styles.css?v=$v\"#" site/index.html
+          grep -n "app.js\|styles.css" site/index.html
 
       - name: Deploy
         uses: cloudflare/wrangler-action@v3
