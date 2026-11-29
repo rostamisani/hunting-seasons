@@ -6,3 +6,16 @@
 
 /*
   Access-Control-Allow-Origin: *
+
+# Always check for a newer version of the site's code and data,
+# so visitors see updates right after a deploy.
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/*.js
+  Cache-Control: public, max-age=0, must-revalidate
+/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+/*.json
+  Cache-Control: public, max-age=0, must-revalidate
